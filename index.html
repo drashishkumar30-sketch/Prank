@@ -4,79 +4,194 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Payment Scanner</title>
+<title>Ashish Sir's Payment Portal</title>
+
 <style>
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background: linear-gradient(135deg,#ffe0ec,#e4d9ff);
   font-family: Arial, sans-serif;
-  text-align: center;
+  background: linear-gradient(135deg, #ffe0ec, #e8dfff);
   color: #292044;
+  text-align: center;
+  padding: 25px 12px;
 }
+
 .container {
   background: white;
-  padding: 30px 22px;
-  margin: 18px;
+  max-width: 480px;
+  min-height: 85vh;
+  margin: auto;
+  padding: 35px 20px;
   border-radius: 25px;
-  box-shadow: 0 8px 30px #0002;
-  max-width: 390px;
-  width: 100%;
+  box-shadow: 0 10px 35px #0002;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
-h1 { color: #e83e8c; }
+
+h1 {
+  color: #ed398b;
+  font-size: 36px;
+}
+
+h2 {
+  font-size: 25px;
+  line-height: 1.5;
+}
+
+p {
+  font-size: 19px;
+  line-height: 1.6;
+}
+
 button {
-  border: 0;
-  background: #e83e8c;
+  background: #ed398b;
   color: white;
-  padding: 15px 25px;
+  border: none;
+  padding: 17px 28px;
   border-radius: 30px;
-  font-size: 17px;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 20px;
   cursor: pointer;
+  box-shadow: 0 5px 15px #ed398b55;
 }
-#reveal { display:none; }
-.gif {
+
+button:active {
+  transform: scale(.96);
+}
+
+#reveal {
+  display: none;
   width: 100%;
-  max-width: 330px;
-  border-radius: 15px;
-  margin-top: 15px;
 }
+
+.party {
+  font-size: 48px;
+}
+
+.meme {
+  width: 100%;
+  max-width: 340px;
+  border-radius: 15px;
+  margin: 20px auto;
+  display: block;
+}
+
+.claps {
+  font-size: 40px;
+  animation: clap 0.45s infinite alternate;
+  margin: 15px;
+}
+
+@keyframes clap {
+  from { transform: scale(1) rotate(-5deg); }
+  to { transform: scale(1.18) rotate(5deg); }
+}
+
+.small {
+  font-size: 15px;
+  color: #888;
+}
+
 </style>
 </head>
+
 <body>
+
 <div class="container">
+
   <div id="start">
-    <h1>💸 Payment Scanner 💸</h1>
-    <p>Thank you for choosing Ashish Sir!</p>
-    <p>Processing your special request...</p>
-    <h2>₹ 0.00</h2>
-    <button onclick="prank()">Check Payment Status</button>
+
+    <div class="party">💸</div>
+
+    <h1>ASHISH SIR'S<br>PAYMENT PORTAL</h1>
+
+    <p>Thank you for choosing your favourite teacher!</p>
+
+    <h2>Payment Request</h2>
+
+    <p>Special Group Retention Fee</p>
+
+    <h1 style="color:#292044">₹ 0.00</h1>
+
+    <button onclick="showPrank()">
+      CHECK PAYMENT STATUS
+    </button>
+
+    <p class="small">
+      Please proceed to verify your transaction.
+    </p>
+
   </div>
+
 
   <div id="reveal">
-    <h1>🎉 CONGRATULATIONS 🎉</h1>
-    <h2>Aapke saath prank ho gaya hai! 😂</h2>
 
-    <img class="gif"
-      src="https://media.tenor.com/PLACEHOLDER/gif"
-      alt="Gajab beizzati hai meme">
+    <div class="party">🎉🥳🎊</div>
 
-    <h2>GAJAB BEZZATI HAI YAAR! 😭</h2>
-    <p>Payment: ₹0</p>
-    <p>Emotional damage: UNLIMITED 💀</p>
-    <h1>👏👏👏</h1>
-    <p>Thank you for your cooperation, students.</p>
-    <h3>Regards,<br>Ashish Kumar Sir 😎</h3>
+    <h1>CONGRATULATIONS!</h1>
+
+    <h2>
+      Aapke saath prank ho gaya hai! 😂
+    </h2>
+
+    <img
+      class="meme"
+      src="https://media1.tenor.com/m/gDf6-KORRHYAAAAd/gajab-bejjati-hai-yr.gif"
+      alt="Gajab Beizzati Hai Yaar"
+      onerror="this.style.display='none'; document.getElementById('gifFallback').style.display='block';"
+    >
+
+    <h2 id="gifFallback" style="display:none">
+      GAJAB BEZZATI HAI YAAR! 😭
+    </h2>
+
+    <h1>GAJAB BEZZATI HAI YAAR!</h1>
+
+    <div class="claps">
+      👏🏻👏🏻👏🏻
+    </div>
+
+    <h2>PAYMENT DETAILS</h2>
+
+    <p>Amount Received: ₹0.00 💀</p>
+
+    <p>Emotional Damage: UNLIMITED ☠️</p>
+
+    <p>Group Retention Fee: NOT APPLICABLE 😂</p>
+
+    <div class="claps">
+      👏🏻👏🏻👏🏻
+    </div>
+
+    <h2>Thank you, dear students! ❤️</h2>
+
+    <p>
+      Your loyalty is appreciated.<br>
+      Your money is not required.<br>
+      Your prank tolerance is questionable. 🤣
+    </p>
+
+    <h2>Regards,<br>Ashish Kumar Sir 😎</h2>
+
   </div>
+
 </div>
 
 <script>
-function prank() {
+function showPrank() {
   document.getElementById("start").style.display = "none";
   document.getElementById("reveal").style.display = "block";
+  window.scrollTo(0, 0);
 }
 </script>
+
 </body>
 </html>
