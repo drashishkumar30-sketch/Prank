@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment Scanner</title>
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg,#ffe0ec,#e4d9ff);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: #292044;
+}
+.container {
+  background: white;
+  padding: 30px 22px;
+  margin: 18px;
+  border-radius: 25px;
+  box-shadow: 0 8px 30px #0002;
+  max-width: 390px;
+  width: 100%;
+}
+h1 { color: #e83e8c; }
+button {
+  border: 0;
+  background: #e83e8c;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-size: 17px;
+  cursor: pointer;
+}
+#reveal { display:none; }
+.gif {
+  width: 100%;
+  max-width: 330px;
+  border-radius: 15px;
+  margin-top: 15px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div id="start">
+    <h1>💸 Payment Scanner 💸</h1>
+    <p>Thank you for choosing Ashish Sir!</p>
+    <p>Processing your special request...</p>
+    <h2>₹ 0.00</h2>
+    <button onclick="prank()">Check Payment Status</button>
+  </div>
+
+  <div id="reveal">
+    <h1>🎉 CONGRATULATIONS 🎉</h1>
+    <h2>Aapke saath prank ho gaya hai! 😂</h2>
+
+    <img class="gif"
+      src="https://media.tenor.com/PLACEHOLDER/gif"
+      alt="Gajab beizzati hai meme">
+
+    <h2>GAJAB BEZZATI HAI YAAR! 😭</h2>
+    <p>Payment: ₹0</p>
+    <p>Emotional damage: UNLIMITED 💀</p>
+    <h1>👏👏👏</h1>
+    <p>Thank you for your cooperation, students.</p>
+    <h3>Regards,<br>Ashish Kumar Sir 😎</h3>
+  </div>
+</div>
+
+<script>
+function prank() {
+  document.getElementById("start").style.display = "none";
+  document.getElementById("reveal").style.display = "block";
+}
+</script>
+</body>
+</html>
